@@ -1,3 +1,14 @@
+=== 3.12.2 / 2026-12-14
+
+* 1 minor enhancement:
+
+  * Extended stylesheet helper to take optional href arg.
+
+* 2 bug fixes:
+
+  * Moved svg to text_files. Added jpeg. Left some notes
+  * Removed ancient usage of ERB.
+
 === 3.12.1 / 2026-04-14
 
 * 1 bug fix:
